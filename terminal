@@ -1,0 +1,7 @@
+
+git init
+git add .
+git commit -m "initial commit"
+git remote add origin https://github.com/khaleedalih1512-bit/MY-WEBSITE_GROUP-BARCODE
+git push origin main
+
